@@ -1,6 +1,6 @@
 <!DOCTYPE html>
 <html lang="th"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>บันทึกมิเตอร์ประจำวัน (อาคารสุพรีม)</title>
+<title>บันทึกมิเตอร์ประจำวัน (อาคารสุพรีม) Fixed52</title>
 <style>
 *{box-sizing:border-box}body{margin:0;font-family:system-ui,Sarabun,Arial,sans-serif;background:#F8FAFC;color:#0F172A}
 header{background:#fff;padding:22px 16px 12px;text-align:center;border-bottom:1px solid #E2E8F0}header h1{margin:0;font-size:26px}header p{margin:6px 0 0;color:#64748B}
@@ -37,7 +37,7 @@ button{border:0;border-radius:10px;padding:11px 16px;font-size:16px;font-weight:
 .graph-col{flex:1;display:flex;flex-direction:column;align-items:center;justify-content:flex-end;gap:4px}
 .graph-x{font-size:11px;color:#334155;text-align:center}
 </style></head><body>
-<header id="mainHeader"><h1>บันทึกมิเตอร์ประจำวัน (อาคารสุพรีม)</h1><div style="margin-top:8px"><span class="badge">เชื่อม Google Sheets แล้ว ✅</span></div></header>
+<header id="mainHeader"><h1>บันทึกมิเตอร์ประจำวัน (อาคารสุพรีม)</h1><div style="margin-top:6px"><span style="display:inline-block;background:#0F172A;color:#fff;padding:4px 12px;border-radius:999px;font-size:13px;font-weight:800">Fixed52</span> <span style="font-size:13px;color:#64748B">แจ้งเตือนถอยหลัง / กระโดดเกิน 50% • Excel แถวแดง</span></div><div style="margin-top:8px"><span class="badge">เชื่อม Google Sheets แล้ว ✅</span></div></header>
 <div class="topbar" id="mainTopbar"><label>เลือกเดือน</label><select id="monthSel" onchange="loadCounts()"><option value="01">มกราคม</option><option value="02">กุมภาพันธ์</option><option value="03">มีนาคม</option><option value="04">เมษายน</option><option value="05">พฤษภาคม</option><option value="06">มิถุนายน</option><option value="07">กรกฎาคม</option><option value="08">สิงหาคม</option><option value="09">กันยายน</option><option value="10">ตุลาคม</option><option value="11" selected>พฤศจิกายน</option><option value="12">ธันวาคม</option></select><label>ปี พ.ศ.</label><select id="yearSel" onchange="loadCounts()"><option value="2565">2565</option><option value="2566">2566</option><option value="2567">2567</option><option value="2568">2568</option><option value="2569" selected>2569</option><option value="2570">2570</option><option value="2571">2571</option></select>
 <button class="btn-dark" onclick="document.getElementById('exportModal').classList.add('open');document.getElementById('expMonth').value=document.getElementById('monthSel').value;document.getElementById('expYear').value=document.getElementById('yearSel').value;updateExp();">📥 ส่งออก Excel ของเดือนที่เลือก</button> <button class="export-graph-btn" onclick="document.getElementById('graphModal').classList.add('open');document.getElementById('gMonth').value=document.getElementById('monthSel').value;document.getElementById('gYear').value=document.getElementById('yearSel').value;">📊 ส่งออกกราฟ</button>
 <button class="btn-gray" onclick="document.getElementById('settingsModal').classList.add('open');document.getElementById('apiUrlInput').value=API_URL;">⚙️ ตั้งค่า Google Sheets</button></div>
